@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ricky Notaro | Senior Fullstack Developer</title>
+  <meta name="description" content="Ricky Notaro — Senior Fullstack Developer based in Montreal. 12+ years of experience in fintech, web development, and IT security.">
+  <meta property="og:title" content="Ricky Notaro | Senior Fullstack Developer">
+  <meta property="og:description" content="Senior Fullstack Developer based in Montreal. 12+ years of experience in fintech, web development, and IT security.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rickynotaro.com">
+  <link rel="canonical" href="https://rickynotaro.com">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    (function() {
+      var saved = localStorage.getItem('theme');
+      if (saved) {
+        document.documentElement.setAttribute('data-theme', saved);
+      } else if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#hero" class="nav__logo">RN</a>
+      <ul class="nav__list" id="nav-list">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#experience" class="nav__link">Experience</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+      <div class="nav__actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+          <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <button class="nav__hamburger" id="nav-hamburger" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero__content">
+        <p class="hero__greeting">Hello, I'm</p>
+        <h1 class="hero__name">Ricky Notaro</h1>
+        <h2 class="hero__title">Senior Fullstack Developer</h2>
+        <p class="hero__summary">Building secure, scalable solutions in fintech at National Bank of Canada. Based in Montreal.</p>
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--primary">View My Work</a>
+          <a href="#contact" class="btn btn--outline">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__heading reveal">About Me</h2>
+        <div class="about__grid">
+          <div class="about__text reveal">
+            <p>I'm a fullstack developer with over 12 years of experience building web applications across diverse technology stacks. My journey started when I co-founded <strong>3D Universalis</strong>, a 3D printing startup, while studying at the Ecole de technologie superieure (ETS) in Montreal.</p>
+            <p>Since then, I've worked across the full spectrum of web development — from PHP and Ruby on Rails at <strong>SimplyPHP</strong> and <strong>StarDust Testing</strong>, to enterprise-grade Java, C#, and Vue.js applications at the <strong>National Bank of Canada</strong>, where I've spent the last 9+ years.</p>
+            <p>I'm passionate about IT security and fintech, and I enjoy solving complex problems at the intersection of software engineering and financial crime prevention.</p>
+          </div>
+          <div class="about__card reveal">
+            <ul class="about__facts">
+              <li><span class="about__label">Location</span><span>Montreal, Canada</span></li>
+              <li><span class="about__label">Experience</span><span>12+ years</span></li>
+              <li><span class="about__label">Education</span><span>ETS (Ecole de technologie superieure)</span></li>
+              <li><span class="about__label">Focus</span><span>Fintech, IT Security</span></li>
+              <li><span class="about__label">Languages</span><span>French, English</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section section--alt" id="experience">
+      <div class="container">
+        <h2 class="section__heading reveal">Experience</h2>
+        <div class="timeline">
+
+          <div class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <span class="timeline__date">2015 &mdash; Present</span>
+              <h3 class="timeline__role">National Bank of Canada</h3>
+              <div class="timeline__subroles">
+                <p><strong>Analyst Principal QA, Data & Cybercrime</strong> <span class="timeline__period">Current</span></p>
+                <p><strong>Senior Fullstack Developer</strong></p>
+                <p><strong>Senior Backend Developer</strong></p>
+                <p><strong>Test Automation Developer</strong></p>
+              </div>
+              <p class="timeline__desc">Progressed through multiple roles at Canada's 6th largest bank, contributing to fintech solutions, quality assurance strategy, and financial crime prevention systems.</p>
+              <div class="tags">
+                <span class="tag">Java</span>
+                <span class="tag">C#</span>
+                <span class="tag">Vue.js</span>
+                <span class="tag">Docker</span>
+                <span class="tag">Azure</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">CI/CD</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <span class="timeline__date">2014 &mdash; 2015</span>
+              <h3 class="timeline__role">SimplyPHP</h3>
+              <p class="timeline__position">PHP & Ruby on Rails Fullstack Developer</p>
+              <p class="timeline__desc">Developed and maintained web applications using PHP and Ruby on Rails, working across multiple client projects in an agency setting.</p>
+              <div class="tags">
+                <span class="tag">PHP</span>
+                <span class="tag">Ruby</span>
+                <span class="tag">Rails</span>
+                <span class="tag">Symfony</span>
+                <span class="tag">Laravel</span>
+                <span class="tag">MySQL</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <span class="timeline__date">2013 &mdash; 2014</span>
+              <h3 class="timeline__role">StarDust Testing</h3>
+              <p class="timeline__position">Full-Stack Developer</p>
+              <p class="timeline__desc">Developed and maintained in-house crowdtesting platforms and test management tools for a quality assurance services company.</p>
+              <div class="tags">
+                <span class="tag">PHP</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">HTML/CSS</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal">
+            <div class="timeline__dot"></div>
+            <div class="timeline__card">
+              <span class="timeline__date">2012 &mdash; 2013</span>
+              <h3 class="timeline__role">3D Universalis</h3>
+              <p class="timeline__position">Co-founder & Tech Lead</p>
+              <p class="timeline__desc">Co-founded a 3D printing startup while studying at ETS. Led technology decisions and built the company's web presence and internal tools.</p>
+              <div class="tags">
+                <span class="tag">JavaScript</span>
+                <span class="tag">HTML/CSS</span>
+                <span class="tag">Startup</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section__heading reveal">Skills</h2>
+        <div class="skills__grid">
+
+          <div class="skills__card reveal">
+            <h3 class="skills__category">Frontend</h3>
+            <div class="tags">
+              <span class="tag">HTML/CSS</span>
+              <span class="tag">Sass</span>
+              <span class="tag">LESS</span>
+              <span class="tag">JavaScript (ES6)</span>
+              <span class="tag">jQuery</span>
+              <span class="tag">Bootstrap</span>
+              <span class="tag">Vue.js</span>
+            </div>
+          </div>
+
+          <div class="skills__card reveal">
+            <h3 class="skills__category">Backend</h3>
+            <div class="tags">
+              <span class="tag">PHP</span>
+              <span class="tag">Java</span>
+              <span class="tag">Ruby</span>
+              <span class="tag">Rails</span>
+              <span class="tag">C#</span>
+              <span class="tag">Symfony</span>
+              <span class="tag">Laravel</span>
+            </div>
+          </div>
+
+          <div class="skills__card reveal">
+            <h3 class="skills__category">Data & Infrastructure</h3>
+            <div class="tags">
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Azure</span>
+              <span class="tag">AWS</span>
+              <span class="tag">Linux</span>
+              <span class="tag">Nginx</span>
+            </div>
+          </div>
+
+          <div class="skills__card reveal">
+            <h3 class="skills__category">Practices & Tools</h3>
+            <div class="tags">
+              <span class="tag">Git</span>
+              <span class="tag">Scrum / Agile</span>
+              <span class="tag">DevOps</span>
+              <span class="tag">CI/CD</span>
+              <span class="tag">BDD/TDD</span>
+              <span class="tag">JIRA</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section section--alt" id="projects">
+      <div class="container">
+        <h2 class="section__heading reveal">Projects</h2>
+        <div class="projects__grid">
+
+          <div class="projects__card reveal">
+            <h3 class="projects__name">communauto-tools</h3>
+            <p class="projects__desc">A set of tools and utilities for the Communauto car-sharing service, built with Vue.js.</p>
+            <div class="tags">
+              <span class="tag">Vue.js</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <a href="https://github.com/rickynotaro/communauto-tools" class="projects__link" target="_blank" rel="noopener noreferrer">
+              View on GitHub
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </a>
+          </div>
+
+          <div class="projects__card reveal">
+            <h3 class="projects__name">GifvMp4Downloader</h3>
+            <p class="projects__desc">A lightweight Chrome extension for downloading Imgur GifV files as MP4 videos.</p>
+            <div class="tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">Chrome Extension</span>
+            </div>
+            <a href="https://github.com/rickynotaro/GifvMp4Downloader" class="projects__link" target="_blank" rel="noopener noreferrer">
+              View on GitHub
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </a>
+          </div>
+
+          <div class="projects__card reveal">
+            <h3 class="projects__name">lanmomo-website</h3>
+            <p class="projects__desc">Website for LAN Montmorency, a local area network gaming event.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+            <a href="https://github.com/rickynotaro/lanmomo-website" class="projects__link" target="_blank" rel="noopener noreferrer">
+              View on GitHub
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </a>
+          </div>
+
+          <div class="projects__card reveal">
+            <h3 class="projects__name">3du-landing-pages</h3>
+            <p class="projects__desc">Landing pages for 3D Universalis, a 3D printing startup co-founded during university.</p>
+            <div class="tags">
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML/CSS</span>
+            </div>
+            <a href="https://github.com/3d-universalis/3du-landings-pages" class="projects__link" target="_blank" rel="noopener noreferrer">
+              View on GitHub
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container contact__content">
+        <h2 class="section__heading reveal">Get In Touch</h2>
+        <p class="contact__text reveal">I'm always open to discussing new opportunities, interesting projects, or just connecting with fellow developers.</p>
+        <a href="mailto:hello@rickynotaro.com" class="btn btn--primary reveal">Say Hello</a>
+        <div class="contact__socials reveal">
+          <a href="https://github.com/rickynotaro" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="https://x.com/rickynotaro" target="_blank" rel="noopener noreferrer" aria-label="Twitter / X">
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__content">
+      <p>&copy; 2026 Ricky Notaro</p>
+      <div class="footer__links">
+        <a href="https://github.com/rickynotaro" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://x.com/rickynotaro" target="_blank" rel="noopener noreferrer">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
